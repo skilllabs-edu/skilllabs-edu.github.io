@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>S.K.I.L.L. LABS | 1-on-1 Live Online Coding & STEM Tutoring</title>
-  <meta name="description" content="Sheikh Knowledge & Innovative Learning Labs (S.K.I.L.L. LABS) offers live 1-on-1 coding, math, and STEM tutoring for Grades 3-10 students in the US & Canada." />
+  <title>S.K.I.L.L. LABS | 1-on-1 Live Online Coding & STEM Tutoring Worldwide</title>
+  <meta name="description" content="Sheikh Knowledge & Innovative Learning Labs (S.K.I.L.L. LABS) offers live 1-on-1 coding, math, and STEM tutoring for Grades 3-10 students worldwide." />
   <style>
     :root {
       --navy: #0f172a;
@@ -12,7 +12,6 @@
       --royal-dark: #1e3a8a;
       --gold: #f59e0b;
       --gold-hover: #d97706;
-      --gold-soft: #fef3c7;
       --slate: #475569;
       --silver: #e2e8f0;
       --bg-light: #f8fafc;
@@ -201,7 +200,7 @@
     .hero p {
       font-size: 1.12rem;
       color: #cbd5e1;
-      max-width: 660px;
+      max-width: 680px;
       margin: 0 auto 34px;
     }
 
@@ -343,32 +342,49 @@
       margin-bottom: 16px;
     }
 
-    /* Pricing */
-    .currency-toggle {
+    /* Currency Selector */
+    .currency-bar {
       display: flex;
       justify-content: center;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
+      flex-wrap: wrap;
       margin-bottom: 36px;
     }
 
-    .toggle-btn {
-      padding: 8px 18px;
-      border-radius: 999px;
-      border: 1px solid var(--silver);
-      background: var(--white);
+    .currency-bar label {
+      font-size: 0.92rem;
       font-weight: 700;
-      font-size: 0.9rem;
       color: var(--slate);
+    }
+
+    .currency-select {
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 2px solid var(--silver);
+      background: var(--white);
+      color: var(--navy);
+      font-size: 0.95rem;
+      font-weight: 700;
       cursor: pointer;
+      outline: none;
+      transition: border-color 0.2s;
     }
 
-    .toggle-btn.active {
-      background: var(--navy);
-      color: var(--white);
-      border-color: var(--navy);
+    .currency-select:focus,
+    .currency-select:hover {
+      border-color: var(--royal);
     }
 
+    .currency-note {
+      width: 100%;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--slate);
+      margin-top: -4px;
+    }
+
+    /* Pricing */
     .pricing-card {
       position: relative;
       display: flex;
@@ -395,7 +411,7 @@
     }
 
     .price {
-      font-size: 2.4rem;
+      font-size: 2.3rem;
       font-weight: 800;
       color: var(--navy);
       margin: 14px 0 4px;
@@ -524,7 +540,6 @@
   <header>
     <div class="container nav-wrap">
       <a href="#" class="brand">
-        <!-- Upload your logo as logo.png in the same GitHub folder -->
         <img src="logo.png" alt="S.K.I.L.L. LABS Logo" onerror="this.style.display='none'" />
         <div class="brand-text">
           <span class="brand-title">S.K.I.L.L. <span>LABS</span></span>
@@ -544,10 +559,10 @@
   <!-- Hero -->
   <section class="hero">
     <div class="container">
-      <div class="hero-badge">Live 1-on-1 Online Tutoring • US & Canada</div>
+      <div class="hero-badge">Live 1-on-1 Online Tutoring • Worldwide</div>
       <h1>Build Real <span>Coding & STEM</span> Confidence—One Live Class at a Time</h1>
       <p>
-        Personalized 1-on-1 instruction for Grades 3–10 aligned with US Common Core, AP Computer Science, and Canadian provincial curricula (Ontario, BC & Alberta).
+        Personalized 1-on-1 instruction for Grades 3–10 aligned with international school curricula including IB, IGCSE, AP, Common Core, and national boards worldwide.
       </p>
       <div class="hero-actions">
         <a href="#book" class="btn btn-gold">Book a Free 30-Min Demo Class</a>
@@ -560,7 +575,7 @@
   <div class="trust-strip">
     <div class="container trust-grid">
       <div class="trust-item"><span>✓</span>100% Live 1-on-1 Classes</div>
-      <div class="trust-item"><span>✓</span>EST / CST / PST Friendly Slots</div>
+      <div class="trust-item"><span>✓</span>Flexible Global Time Zones</div>
       <div class="trust-item"><span>✓</span>Weekly Parent Progress Updates</div>
       <div class="trust-item"><span>✓</span>No Long-Term Lock-In</div>
     </div>
@@ -591,7 +606,7 @@
           <ul>
             <li>Python fundamentals & mini apps</li>
             <li>HTML, CSS & JavaScript websites</li>
-            <li>AP CS & competition readiness</li>
+            <li>Exam & coding competition readiness</li>
           </ul>
         </div>
         <div class="card">
@@ -599,7 +614,7 @@
           <h3>Math & Problem-Solving Mastery</h3>
           <p>Close concept gaps, boost school grades, and remove daily homework stress with step-by-step clarity.</p>
           <ul>
-            <li>US Common Core & Canadian math</li>
+            <li>Aligned with IB, IGCSE & school boards</li>
             <li>Fractions, Pre-Algebra & Algebra</li>
             <li>Test prep & mental math strategies</li>
           </ul>
@@ -640,12 +655,22 @@
     <div class="container">
       <div class="section-header">
         <h2>Simple Monthly Packages</h2>
-        <p>More than 50% more affordable than local US & Canada tutoring—with senior-level 1-on-1 mentorship.</p>
+        <p>Transparent global pricing with senior-level 1-on-1 mentorship. All plans are billed in USD or your preferred local currency.</p>
       </div>
 
-      <div class="currency-toggle">
-        <button class="toggle-btn active" id="btn-usd" onclick="setCurrency('USD')">USD ($)</button>
-        <button class="toggle-btn" id="btn-cad" onclick="setCurrency('CAD')">CAD (CA$)</button>
+      <div class="currency-bar">
+        <label for="currency-select">Select Currency:</label>
+        <select id="currency-select" class="currency-select" onchange="updatePrices(this.value)">
+          <option value="USD">USD ($) — US Dollar</option>
+          <option value="CAD">CAD (CA$) — Canadian Dollar</option>
+          <option value="GBP">GBP (£) — British Pound</option>
+          <option value="EUR">EUR (€) — Euro</option>
+          <option value="AUD">AUD (A$) — Australian Dollar</option>
+          <option value="AED">AED — UAE Dirham</option>
+          <option value="SGD">SGD (S$) — Singapore Dollar</option>
+          <option value="INR">INR (₹) — Indian Rupee</option>
+        </select>
+        <div class="currency-note" id="currency-note">Base pricing is in USD. Local amounts are approximate conversions.</div>
       </div>
 
       <div class="grid-3">
@@ -654,8 +679,8 @@
           <div>
             <span class="card-tag">1 Class / Week</span>
             <h3>Starter Plan</h3>
-            <div class="price" data-usd="$110" data-cad="CA$150">$110<span> / month</span></div>
-            <div class="per-class" data-usd="$27.50 per 1-on-1 class" data-cad="CA$37.50 per 1-on-1 class">$27.50 per 1-on-1 class</div>
+            <div class="price" data-usd="110" data-classes="4">$110<span> / month</span></div>
+            <div class="per-class">$27.50 per 1-on-1 class</div>
             <ul>
               <li>4 live 50-minute 1-on-1 classes</li>
               <li>Custom homework & practice sheets</li>
@@ -672,8 +697,8 @@
           <div>
             <span class="card-tag">2 Classes / Week</span>
             <h3>Growth Plan</h3>
-            <div class="price" data-usd="$200" data-cad="CA$270">$200<span> / month</span></div>
-            <div class="per-class" data-usd="$25.00 per 1-on-1 class" data-cad="CA$33.75 per 1-on-1 class">$25.00 per 1-on-1 class</div>
+            <div class="price" data-usd="200" data-classes="8">$200<span> / month</span></div>
+            <div class="per-class">$25.00 per 1-on-1 class</div>
             <ul>
               <li>8 live 50-minute 1-on-1 classes</li>
               <li>Hands-on portfolio projects</li>
@@ -689,8 +714,8 @@
           <div>
             <span class="card-tag">3 Classes / Week</span>
             <h3>Mastery Plan</h3>
-            <div class="price" data-usd="$275" data-cad="CA$375">$275<span> / month</span></div>
-            <div class="per-class" data-usd="$22.90 per 1-on-1 class" data-cad="CA$31.25 per 1-on-1 class">$22.90 per 1-on-1 class</div>
+            <div class="price" data-usd="275" data-classes="12">$275<span> / month</span></div>
+            <div class="per-class">$22.90 per 1-on-1 class</div>
             <ul>
               <li>12 live 50-minute 1-on-1 classes</li>
               <li>Accelerated coding + math combo</li>
@@ -732,7 +757,7 @@
     <div class="container">
       <div class="cta-box">
         <h2>Ready to Try a Free 30-Minute Class?</h2>
-        <p>Pick a convenient US/Canada time slot on our calendar or email us directly—we reply within a few hours.</p>
+        <p>Pick a convenient time slot in your local time zone on our calendar or email us directly—we reply within a few hours.</p>
         <div class="hero-actions">
           <!-- Replace the href below with your real Calendly link -->
           <a href="https://calendly.com/" target="_blank" rel="noopener" class="btn btn-gold">Schedule Free Demo on Calendly</a>
@@ -749,37 +774,84 @@
   <footer>
     <div class="container">
       <p><strong>S.K.I.L.L. LABS</strong> — Sheikh Knowledge & Innovative Learning Labs</p>
-      <p style="margin-top: 6px;">© 2026 S.K.I.L.L. LABS. Live 1-on-1 Online Tutoring for US, Canada & Global Students.</p>
+      <p style="margin-top: 6px;">© 2026 S.K.I.L.L. LABS. Live 1-on-1 Online Tutoring for Students Worldwide.</p>
     </div>
   </footer>
 
   <script>
-    function setCurrency(curr) {
-      const prices = document.querySelectorAll('.price');
-      const perClass = document.querySelectorAll('.per-class');
-      const btnUsd = document.getElementById('btn-usd');
-      const btnCad = document.getElementById('btn-cad');
+    // Approximate conversion rates from USD (easy to update anytime)
+    const currencies = {
+      USD: { symbol: '$', rate: 1, decimals: 0 },
+      CAD: { symbol: 'CA$', rate: 1.38, decimals: 0 },
+      GBP: { symbol: '£', rate: 0.79, decimals: 0 },
+      EUR: { symbol: '€', rate: 0.92, decimals: 0 },
+      AUD: { symbol: 'A$', rate: 1.54, decimals: 0 },
+      AED: { symbol: 'AED ', rate: 3.67, decimals: 0 },
+      SGD: { symbol: 'S$', rate: 1.34, decimals: 0 },
+      INR: { symbol: '₹', rate: 84, decimals: 0 }
+    };
 
-      if (curr === 'USD') {
-        btnUsd.classList.add('active');
-        btnCad.classList.remove('active');
-        prices.forEach(el => {
-          el.innerHTML = el.dataset.usd + '<span> / month</span>';
-        });
-        perClass.forEach(el => {
-          el.textContent = el.dataset.usd;
-        });
-      } else {
-        btnCad.classList.add('active');
-        btnUsd.classList.remove('active');
-        prices.forEach(el => {
-          el.innerHTML = el.dataset.cad + '<span> / month</span>';
-        });
-        perClass.forEach(el => {
-          el.textContent = el.dataset.cad;
-        });
-      }
+    function formatAmount(amount, cfg, showDecimals = false) {
+      const formatted = showDecimals
+        ? amount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+        : Math.round(amount).toLocaleString();
+      return cfg.symbol + formatted;
     }
+
+    function updatePrices(code) {
+      const cfg = currencies[code] || currencies.USD;
+      const priceEls = document.querySelectorAll('.price');
+
+      priceEls.forEach(el => {
+        const baseUsd = parseFloat(el.dataset.usd);
+        const classes = parseInt(el.dataset.classes, 10);
+        const convertedMonthly = baseUsd * cfg.rate;
+        const perClass = convertedMonthly / classes;
+
+        el.innerHTML = `${formatAmount(convertedMonthly, cfg)}<span> / month</span>`;
+        const perClassEl = el.nextElementSibling;
+        if (perClassEl && perClassEl.classList.contains('per-class')) {
+          const useDecimals = code !== 'INR';
+          perClassEl.textContent = `${formatAmount(perClass, cfg, useDecimals)} per 1-on-1 class`;
+        }
+      });
+
+      const note = document.getElementById('currency-note');
+      note.textContent = code === 'USD'
+        ? 'Showing base prices in USD.'
+        : `Showing approximate prices in ${code} (base pricing is in USD).`;
+    }
+
+    function detectUserCurrency() {
+      try {
+        const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+        if (tz.includes('Kolkata') || tz.includes('Calcutta')) return 'INR';
+        if (tz.includes('London')) return 'GBP';
+        if (tz.includes('Dubai') || tz.includes('Muscat')) return 'AED';
+        if (tz.includes('Singapore')) return 'SGD';
+        if (tz.startsWith('Australia/')) return 'AUD';
+        if (
+          tz.includes('Toronto') ||
+          tz.includes('Vancouver') ||
+          tz.includes('Edmonton') ||
+          tz.includes('Winnipeg') ||
+          tz.includes('Halifax') ||
+          tz.includes('Montreal')
+        ) return 'CAD';
+        if (tz.startsWith('Europe/')) return 'EUR';
+      } catch (e) {
+        // Fallback to USD
+      }
+      return 'USD';
+    }
+
+    // Auto-detect on page load
+    window.addEventListener('DOMContentLoaded', () => {
+      const detected = detectUserCurrency();
+      const select = document.getElementById('currency-select');
+      select.value = detected;
+      updatePrices(detected);
+    });
   </script>
 
 </body>
